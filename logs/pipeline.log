@@ -1,0 +1,40 @@
+Inicio del pipeline: Thu May 28 22:59:16 CST 2026
+Descargando proteina TGFB1 desde UniProt: https://rest.uniprot.org/uniprotkb/P01137.fasta
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0100   508  100   508    0     0    353      0  0:00:01  0:00:01 --:--:--   354
+Descargando mRNA TGFB1 desde NCBI EFetch: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NM_000660&rettype=fasta&retmode=text
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2895    0  2895    0     0   3934      0 --:--:-- --:--:-- --:--:--  3933
+
+Archivos descargados:
+  /root/proyectos_computo/tgfb1_fasta_pipeline/data/raw/TGFB1_protein_P01137.fasta
+  /root/proyectos_computo/tgfb1_fasta_pipeline/data/raw/TGFB1_mRN_NM_000660.fasta
+
+Vista rapida de la proteina:
+>sp|P01137|TGFB1_HUMAN Transforming growth factor beta-1 proprotein OS=Homo sapiens OX=9606 GN=TGFB1 PE=1 SV=3
+MPPSGLRLLPLLLPLLWLLVLTPGRPAAGLSTCKTIDMELVKRKRIEAIRGQILSKLRLA
+SPPSQGEVPPGPLPEAVLALYNSTRDRVAGESAEPEPEPEADYYAKEVTRVLMVETHNEI
+YDKFKQSTHSIYMFFNTSELREAVPEPVLLSRAELRLLRLKLKVEQHVELYQKYSNNSWR
+YLSNRLLAPSDSPEWLSFDVTGVVRQWLSRGGEIEGFRLSAHCSCDSRDNTLQVDINGFT
+
+Vista rapida del mRNA:
+>NM_000660.7 Homo sapiens transforming growth factor beta 1 (TGFB1), mRNA
+GCCGCCGCCGCCCTTCGCGCCCTGGGCCATCTCCCTCCCACCTCCCTCCGCGGAGCAGCCAGACAGCGAG
+GGCCCCGGCCGGGGGCAGGGGGGACGCCCCGTCCGGGGCACCCCCCCGGCTCTGAGCCGCCCGCGGGGCC
+GGCCTCGGCCCGGAGCGGAGGAAGGAGTCGCCGAGGAGCAGCCTGAGGCCCCAGAGTCTGAGACGAGCCG
+CCGCCGCCCCCGCCACTGCGGGGAGGAGGGGGAGGAGGAGCGGGAGGAGGGACGAGCTGGTCGGGAGAAG
+Analisis completado
+  Estadisticas: /root/proyectos_computo/tgfb1_fasta_pipeline/data/processed/TGFB1_protein_sequence_stats.csv
+  Composicion:  /root/proyectos_computo/tgfb1_fasta_pipeline/data/processed/TGFB1_protein_composition.csv
+  Resumen:      /root/proyectos_computo/tgfb1_fasta_pipeline/results/TGFB1_protein_summary.txt
+  Figura 1:     /root/proyectos_computo/tgfb1_fasta_pipeline/figures/TGFB1_protein_lengths.png
+  Figura 2:     /root/proyectos_computo/tgfb1_fasta_pipeline/figures/TGFB1_protein_composition.png
+Analisis completado
+  Estadisticas: /root/proyectos_computo/tgfb1_fasta_pipeline/data/processed/TGFB1_mRN_sequence_stats.csv
+  Composicion:  /root/proyectos_computo/tgfb1_fasta_pipeline/data/processed/TGFB1_mRN_composition.csv
+  Resumen:      /root/proyectos_computo/tgfb1_fasta_pipeline/results/TGFB1_mRN_summary.txt
+  Figura 1:     /root/proyectos_computo/tgfb1_fasta_pipeline/figures/TGFB1_mRN_lengths.png
+  Figura 2:     /root/proyectos_computo/tgfb1_fasta_pipeline/figures/TGFB1_mRN_composition.png
+Fin del pipeline: Thu May 28 22:59:25 CST 2026

@@ -1,0 +1,22 @@
+Resumen del analisis FASTA
+==========================
+Tipo de secuencia: protein
+Numero de registros: 1
+Longitud total: 390
+Longitud minima: 390
+Longitud maxima: 390
+Longitud media: 390.00
+Peso molecular estimado medio (kDa): 44.32
+GRAVY medio: -0.325
+
+Composicion principal:
+  L: 52 (13.33%)
+  S: 31 (7.95%)
+  P: 30 (7.69%)
+  R: 30 (7.69%)
+  E: 26 (6.67%)
+  A: 24 (6.15%)
+  V: 23 (5.90%)
+  G: 20 (5.13%)
+  K: 18 (4.62%)
+  T: 17 (4.36%)

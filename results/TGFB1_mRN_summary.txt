@@ -1,0 +1,18 @@
+Resumen del analisis FASTA
+==========================
+Tipo de secuencia: nucleotide
+Numero de registros: 1
+Longitud total: 2780
+Longitud minima: 2780
+Longitud maxima: 2780
+Longitud media: 2780.00
+GC medio (%): 63.60
+N medio (%): 0.00
+
+Composicion principal:
+  C: 960 (34.53%)
+  G: 808 (29.06%)
+  A: 527 (18.96%)
+  T: 485 (17.45%)
+  N: 0 (0.00%)
+  U: 0 (0.00%)
